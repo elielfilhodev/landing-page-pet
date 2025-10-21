@@ -1,6 +1,6 @@
 import { About } from "./_components/about";
 import { Footer } from "./_components/footer";
-import { Hero } from "./_components/hero";
+import { Hero } from "./_components/Hero";
 import { Service } from "./_components/service";
 import { Testimonials } from "./_components/testimonials";
 
